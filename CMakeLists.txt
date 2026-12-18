@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.28)
 
 project(
-  c_starter_template
+  CStarterTemplate
   VERSION 0.1.0
   DESCRIPTION "C Starter Template"
   LANGUAGES C)
