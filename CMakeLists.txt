@@ -13,4 +13,5 @@ set(CMAKE_C_EXTENSIONS OFF)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 add_executable(${PROJECT_NAME})
+target_include_directories(${PROJECT_NAME} PUBLIC src)
 target_sources(${PROJECT_NAME} PRIVATE src/main.c)
